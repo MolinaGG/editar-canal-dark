@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Dois cafés · estudo de motion</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #151914; color: #fcf7e8; font-family: Arial, sans-serif; }
+    #cafes { width: 1280px; height: 720px; overflow: hidden; position: relative;
+      background: radial-gradient(ellipse at 23% 48%, #3c4533, #1c231c 54%, #111510); }
+    .scene { position: absolute; inset: 0; }
+    header { position: absolute; top: 42px; left: 66px; font-size: 18px; letter-spacing: 3px; color: #b7c6ae; }
+    h1 { position: absolute; top: 77px; left: 62px; margin: 0; font-size: 72px; letter-spacing: -4px; }
+    .display { position: absolute; top: 194px; width: 525px; height: 350px; }
+    .left { left: 75px; } .right { right: 64px; }
+    .bag { position: absolute; width: 164px; height: 183px; top: 0; left: 12px;
+      background: linear-gradient(104deg, #a58862, #efddad 13%, #dbbc84 70%, #9c815b);
+      clip-path: polygon(5% 0,95% 0,94% 10%,100% 21%,98% 98%,7% 100%,0 90%,3% 18%);
+      text-align: center; padding-top: 58px; color: #352c20; font: bold 32px Georgia, serif;
+      animation: arrival .78s cubic-bezier(.15,.85,.23,1) both; }
+    .bag::before { content: ''; position: absolute; top: 15px; left: 10px; right: 10px; height: 4px;
+      border-block: 2px solid #a18a64; }
+    .bag small { display: block; padding-top: 8px; font: 13px Arial,sans-serif; letter-spacing: 3px; }
+    .right .bag { background: linear-gradient(104deg,#72815b,#c4d2a1 15%,#adbc89 70%,#7e896c); }
+    .price { position: absolute; left: 200px; top: 40px; font-size: 64px; font-weight: bold; letter-spacing: -3px; }
+    .weight { position: absolute; left: 203px; top: 116px; color: #d8decf; font-size: 33px;
+      animation: reveal .5s 3s both; }
+    .portions { position: absolute; display: flex; gap: 9px; top: 208px; left: 10px; }
+    .portion { display: block; height: 44px; width: 69px; border-radius: 50%;
+      border: 2px solid #ab8259; box-shadow: inset -4px -8px 0 #65482f, 0 6px 10px #131811;
+      background: radial-gradient(ellipse at 33% 27%, #c29d6a 3%, #956942 56%, #6c492d);
+      animation: land .72s cubic-bezier(.18,.73,.28,1) both; animation-delay: 3.35s; }
+    .portion:nth-child(2) { animation-delay: 3.63s; } .portion:nth-child(3) { animation-delay: 3.91s; }
+    .portion:nth-child(4) { animation-delay: 4.19s; } .portion:nth-child(5) { animation-delay: 4.47s; }
+    .unit { position: absolute; left: 12px; top: 270px; font-size: 22px; color: #c3ccbb; animation: reveal .5s 4.6s both; }
+    .answer { position: absolute; left: 12px; top: 319px; font-size: 46px; font-weight: bold;
+      letter-spacing: -1px; color: #b4ee6a; animation: reveal .7s 8s both; }
+    .answer em { font-size: 25px; color: #f2eddc; font-weight: normal; font-style: normal; }
+    footer { position: absolute; bottom: 35px; left: 67px; right: 67px; padding-top: 15px; border-top: 1px solid #737b67;
+      display: flex; justify-content: space-between; color: #c8cfbf; font-size: 18px; }
+    @keyframes arrival { from { opacity: .25; transform: translateY(15px) rotate(-3deg); } to { opacity: 1; transform: none; } }
+    @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes land { from { opacity: 0; transform: translate(-24px,-78px) scale(.48); }
+      70% { opacity: 1; transform: translate(0,2px) scale(1.03,.94); } to { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body>
+  <main data-hf-id="hf-7xxg" id="cafes" data-no-timeline data-composition-id="cafes" data-start="0" data-duration="12" data-width="1280" data-height="720" data-fps="30">
+    <div data-hf-id="hf-o6cl" id="comparacao" class="scene clip" data-start="0" data-duration="12" data-track-index="0">
+      <header data-hf-id="hf-um2p">ONDE O CAPITAL ENCONTRA O CÓDIGO</header>
+      <h1 data-hf-id="hf-rcyv">Qual café você leva?</h1>
+      <section data-hf-id="hf-0zh7" class="display left" aria-label="Café de quinhentos gramas">
+        <div data-hf-id="hf-3bqb" class="bag">CAFÉ<small data-hf-id="hf-9rrx">TORRADO</small></div>
+        <div data-hf-id="hf-4v2p" class="price">R$ 20</div><div data-hf-id="hf-r2sm" class="weight">500 g</div>
+        <div data-hf-id="hf-mlb8" class="portions"><i data-hf-id="hf-nl55" class="portion"></i><i data-hf-id="hf-fbgd" class="portion"></i><i data-hf-id="hf-gidg" class="portion"></i><i data-hf-id="hf-g42f" class="portion"></i><i data-hf-id="hf-hazi" class="portion"></i></div>
+        <div data-hf-id="hf-jmo5" class="unit">5 porções de 100 g</div><div data-hf-id="hf-8x7s" class="answer">R$ 4,00 <em data-hf-id="hf-epi2">/ 100 g</em></div>
+      </section>
+      <section data-hf-id="hf-1a6s" class="display right" aria-label="Café de quatrocentos gramas">
+        <div data-hf-id="hf-stgj" class="bag">CAFÉ<small data-hf-id="hf-5w4x">TORRADO</small></div>
+        <div data-hf-id="hf-txz6" class="price">R$ 18</div><div data-hf-id="hf-rht5" class="weight">400 g</div>
+        <div data-hf-id="hf-veho" class="portions"><i data-hf-id="hf-gwoh" class="portion"></i><i data-hf-id="hf-i3lk" class="portion"></i><i data-hf-id="hf-hpaj" class="portion"></i><i data-hf-id="hf-iw7m" class="portion"></i></div>
+        <div data-hf-id="hf-1vow" class="unit">4 porções de 100 g</div><div data-hf-id="hf-am45" class="answer">R$ 4,50 <em data-hf-id="hf-k81q">/ 100 g</em></div>
+      </section>
+      <footer data-hf-id="hf-d3ia"><span data-hf-id="hf-ghfr">Comparação por peso</span><span data-hf-id="hf-k0dm">Preços fictícios</span></footer>
+    </div>
+  </main>
+</body>
+</html>

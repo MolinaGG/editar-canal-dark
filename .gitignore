@@ -1,0 +1,6 @@
+.hyperframes/
+node_modules/
+renders/
+.env
+.env.*
+.thumbnails/
