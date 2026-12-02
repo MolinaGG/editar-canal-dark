@@ -28,6 +28,6 @@ Depois da gravação, experimente: “Retome o episódio com a minha narração.
 
 ## Créditos e licença
 
-Projeto do canal **Onde o Capital encontra o Código**. A organização das etapas parte do [fluxo de edição de Lucas Leite](https://github.com/LeiteZ/fluxo-de-edicao), com adaptação para narração sem apresentador e exemplo próprio. Consulte a [licença da skill](LICENSE) e a [licença do fluxo de origem](LICENSE-Lucas-Leite.txt).
+A skill de edição e a demonstração dos dois cafés são criações originais de **Guilherme Molina** (`MolinaGG`) para o canal **Onde o Capital encontra o Código**. Consulte a [licença MIT](LICENSE).
 
 O [HyperFrames](https://github.com/heygen-com/hyperframes) é um projeto independente com licença Apache-2.0. Esta skill referencia a CLI 0.9.104. A demonstração usa formas e movimento autorais em HTML e CSS, sem dependências visuais externas. Os preços são fictícios.

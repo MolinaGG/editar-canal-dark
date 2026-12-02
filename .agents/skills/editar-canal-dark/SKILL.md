@@ -5,6 +5,8 @@ description: Criar, retomar ou revisar um vídeo narrado sem apresentador em cen
 
 # Editar um vídeo sem rosto
 
+Skill autoral de Guilherme Molina (MolinaGG), criada para o canal Onde o Capital encontra o Código.
+
 Trabalhe na pasta do episódio indicada pela pessoa. Identifique a entrega desta vez (por exemplo, roteiro, protótipo ou filme completo). Se já houver um projeto, leia o briefing, o estado e a última revisão antes de mexer na timeline. Preserve originais, crie versões para as entregas e respeite o formato escolhido. Em Windows, prefira o aplicativo desktop do HyperFrames para prévia e o DaVinci Resolve para a montagem quando disponível. Para um fluxo só com HyperFrames, finalize em MP4 pela CLI.
 
 ## Começo · a pergunta e a voz
