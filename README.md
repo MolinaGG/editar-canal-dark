@@ -1,8 +1,10 @@
-# Editar canal dark com HyperFrames
+# Editar vídeos narrados com HyperFrames
 
-Uma skill em português para levar um vídeo sem rosto da primeira pergunta ao MP4. Você pode entrar com uma ideia, uma narração ou um projeto em andamento. A skill organiza o roteiro, o corte, o motion e o som, e orienta a revisão no HyperFrames ou no DaVinci Resolve.
+Uma skill em português para levar vídeos narrados (sem rosto, documentais ou com apresentador) e Shorts da primeira pergunta ao MP4. Você pode entrar com uma ideia, uma narração ou um projeto em andamento. A skill organiza o roteiro, o corte, o motion e o som, e orienta a revisão no HyperFrames ou no DaVinci Resolve.
 
 **[Baixe o guia em PDF](guia-canal-dark.pdf)** · **[Abra a skill](.agents/skills/editar-canal-dark/SKILL.md)** · **[Veja a demonstração de 12 segundos](exemplo-dois-cafes.mp4)**
+
+O fluxo mantém a composição editável e o MP4 final; escolha 16:9 para vídeos completos ou 9:16 para Shorts/Reels. O mapa de motion, as margens seguras, a revisão pós-corte da voz e o gate técnico orientam a entrega sem sacrificar a narrativa.
 
 ## Comece pelo primeiro vídeo
 
