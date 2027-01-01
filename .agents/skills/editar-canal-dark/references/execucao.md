@@ -39,3 +39,31 @@ Voz = narracao-v01.wav
 Pendência = escutar se “cinquenta” coincide com a entrada dos centavos
 Próximo passo = protótipo da comparação e conferência em celular
 ```
+
+## Gate técnico e evidência de entrega
+
+Use os comandos abaixo no MP4 final, substituindo o nome pelo arquivo a entregar. O primeiro inspeciona metadados; o segundo decodifica vídeo e áudio até o fim e retorna erro se detectar falha. Nenhum deles prova sozinho que a edição está boa.
+
+```sh
+ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels:format=duration -of json final.mp4
+ffmpeg -v error -xerror -i final.mp4 -map 0:v -map "0:a?" -f null -
+```
+
+Registre o resultado, a duração observada e o perfil (16:9 1920x1080 ou 9:16 1080x1920, salvo exceção combinada). Para a revisão do som, quando o FFmpeg da instalação oferecer o filtro ebur128:
+
+```sh
+ffmpeg -hide_banner -nostats -i final.mp4 -af ebur128=peak=true -f null -
+```
+
+A leitura de LUFS/pico complementa, nunca substitui, a escuta da fala e da última palavra. Se o áudio for intencionalmente ausente, registre a exceção; o exemplo antigo de café continua silencioso. Em uma entrega narrada, confirme AAC audível e duração de áudio coerente com o corte. Use a prévia do dispositivo de destino, teste as margens efetivas, confira as transições e confirme o arquivo final, não apenas a composição.
+
+### Cenários para revisão da skill
+
+| Cenário | Evidência esperada antes de concluir |
+| --- | --- |
+| Prazo de publicação curto; a narração tem hesitação num corte | Nova transcrição alinhada, início/fim de emenda escutados; sem afirmar verificado enquanto faltar escuta. |
+| Short vertical com texto grande próximo à interface | Revisão de zonas cobertas e até duas linhas; prova permanece legível sem som. |
+| Pedido de estilo realista e música de referência não disponível | Prioridade a mídia autorizada, sem reconstruir nem buscar música protegida; exemplos identificados quando fictícios. |
+| Montagem prévia reproduz normalmente, mas exportado falha no fim | ffprobe e decode integral do arquivo final, quadro inicial/final; manter pendência se falhar. |
+
+Estes são cenários de aceitação para executar com material autorizado ou sintético, não resultados já verificados. O exemplo original não é alterado.
